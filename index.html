@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="OskemenBuild - Leading construction company in Oskemen, Kazakhstan. Professional building and construction services.">
+    <title>OskemenBuild - Construction Services in Oskemen, Kazakhstan</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-hard-hat"></i>
+                    <span class="logo-text">OskemenBuild</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active" data-translate="nav_home">Home</a></li>
+                    <li><a href="#services" class="nav-link" data-translate="nav_services">Services</a></li>
+                    <li><a href="#about" class="nav-link" data-translate="nav_about">About Us</a></li>
+                    <li><a href="#contact" class="nav-link nav-cta" data-translate="nav_contact">Contact</a></li>
+                </ul>
+                <div class="nav-right">
+                    <div class="language-switcher">
+                        <select id="langSelect" class="lang-select">
+                            <option value="en">English</option>
+                            <option value="ru">Русский</option>
+                            <option value="kk">Қазақша</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title" data-translate="hero_title">Building Dreams in Oskemen</h1>
+                <p class="hero-subtitle" data-translate="hero_subtitle">Professional construction services in Kazakhstan's industrial heart</p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-primary" data-translate="btn_services">Our Services</a>
+                    <a href="#contact" class="btn btn-secondary" data-translate="btn_quote">Get Quote</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="services_title">Our Services</h2>
+                <p class="section-subtitle" data-translate="services_subtitle">Comprehensive construction solutions for your every need</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="service_commercial_title">Commercial Construction</h3>
+                    <p class="service-description" data-translate="service_commercial_desc">Modern office buildings, retail spaces, and commercial complexes designed for functionality and aesthetics.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="service_residential_title">Residential Construction</h3>
+                    <p class="service-description" data-translate="service_residential_desc">Quality homes and apartment buildings built with precision and care for your family.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="service_industrial_title">Industrial Projects</h3>
+                    <p class="service-description" data-translate="service_industrial_desc">Large-scale industrial facilities and warehouses to support Kazakhstan's growing economy.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="service_renovation_title">Renovation & Remodeling</h3>
+                    <p class="service-description" data-translate="service_renovation_desc">Transform existing spaces with our expert renovation services.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-road"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="service_infrastructure_title">Infrastructure</h3>
+                    <p class="service-description" data-translate="service_infrastructure_desc">Roads, bridges, and public infrastructure development.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="service_pm_title">Project Management</h3>
+                    <p class="service-description" data-translate="service_pm_desc">End-to-end project management ensuring quality, timeliness, and budget control.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=800&auto=format&fit=crop" alt="Construction site in Kazakhstan" class="about-img">
+                    <div class="about-stat">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label" data-translate="years_experience">Years Experience</div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h2 class="section-title" data-translate="about_title">About OskemenBuild</h2>
+                    <p class="about-text" data-translate="about_text1">
+                        Established in the heart of East Kazakhstan, OskemenBuild has been a trusted name in construction 
+                        across Kazakhstan for over 15 years. We specialize in delivering high-quality construction projects 
+                        that stand the test of time.
+                    </p>
+                    <p class="about-text" data-translate="about_text2">
+                        Located in Oskemen, Kazakhstan's industrial hub, we understand the unique challenges and opportunities 
+                        of building in our region. Our team combines traditional craftsmanship with modern construction 
+                        techniques to bring your vision to life.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <span class="feature-icon"><i class="fas fa-check-circle"></i></span>
+                            <span class="feature-text" data-translate="feature_licensed">Licensed & Insured</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon"><i class="fas fa-check-circle"></i></span>
+                            <span class="feature-text" data-translate="feature_pricing">Competitive Pricing</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon"><i class="fas fa-check-circle"></i></span>
+                            <span class="feature-text" data-translate="feature_materials">Quality Materials</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon"><i class="fas fa-check-circle"></i></span>
+                            <span class="feature-text" data-translate="feature_delivery">Timely Delivery</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="contact_title">Get in Touch</h2>
+                <p class="section-subtitle" data-translate="contact_subtitle">Ready to start your construction project? Contact us today!</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-details">
+                            <h4 data-translate="contact_address_label">Address</h4>
+                            <p>Oskemen, East Kazakhstan<br>Kazakhstan</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div class="contact-details">
+                            <h4 data-translate="contact_phone_label">Phone</h4>
+                            <p>+7 (XXX) XXX-XX-XX</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-details">
+                            <h4 data-translate="contact_email_label">Email</h4>
+                            <p>info@oskemenbuild.kz</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-globe"></i></div>
+                        <div class="contact-details">
+                            <h4 data-translate="contact_website_label">Website</h4>
+                            <p>www.oskemenbuild.kz</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" class="form-input" data-placeholder="contact_name_placeholder" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-input" data-placeholder="contact_email_placeholder" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" class="form-input" data-placeholder="contact_phone_placeholder">
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-input form-textarea" rows="5" data-placeholder="contact_message_placeholder" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block" data-translate="btn_send">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-hard-hat"></i>
+                        <span class="logo-text">OskemenBuild</span>
+                    </div>
+                    <p class="footer-description" data-translate="footer_tagline">Building excellence in Oskemen and across Kazakhstan since 2008.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title" data-translate="footer_quick_links">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home" data-translate="nav_home">Home</a></li>
+                        <li><a href="#services" data-translate="nav_services">Services</a></li>
+                        <li><a href="#about" data-translate="nav_about">About Us</a></li>
+                        <li><a href="#contact" data-translate="nav_contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title" data-translate="footer_services">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services" data-translate="service_commercial_title">Commercial</a></li>
+                        <li><a href="#services" data-translate="service_residential_title">Residential</a></li>
+                        <li><a href="#services" data-translate="service_industrial_title">Industrial</a></li>
+                        <li><a href="#services" data-translate="service_renovation_title">Renovation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title" data-translate="footer_connect">Connect</h4>
+                    <p data-translate="footer_connect_text">Stay connected with us</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-translate="footer_copyright">&copy; 2024 OskemenBuild. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for smooth scrolling and mobile menu -->
+    <script>
+        // Translation data
+        const translations = {
+            en: {
+                nav_home: 'Home',
+                nav_services: 'Services',
+                nav_about: 'About Us',
+                nav_contact: 'Contact',
+                hero_title: 'Building Dreams in Oskemen',
+                hero_subtitle: 'Professional construction services in Kazakhstan\'s industrial heart',
+                btn_services: 'Our Services',
+                btn_quote: 'Get Quote',
+                services_title: 'Our Services',
+                services_subtitle: 'Comprehensive construction solutions for your every need',
+                service_commercial_title: 'Commercial Construction',
+                service_commercial_desc: 'Modern office buildings, retail spaces, and commercial complexes designed for functionality and aesthetics.',
+                service_residential_title: 'Residential Construction',
+                service_residential_desc: 'Quality homes and apartment buildings built with precision and care for your family.',
+                service_industrial_title: 'Industrial Projects',
+                service_industrial_desc: 'Large-scale industrial facilities and warehouses to support Kazakhstan\'s growing economy.',
+                service_renovation_title: 'Renovation & Remodeling',
+                service_renovation_desc: 'Transform existing spaces with our expert renovation services.',
+                service_infrastructure_title: 'Infrastructure',
+                service_infrastructure_desc: 'Roads, bridges, and public infrastructure development.',
+                service_pm_title: 'Project Management',
+                service_pm_desc: 'End-to-end project management ensuring quality, timeliness, and budget control.',
+                years_experience: 'Years Experience',
+                about_title: 'About OskemenBuild',
+                about_text1: 'Established in the heart of East Kazakhstan, OskemenBuild has been a trusted name in construction across Kazakhstan for over 15 years. We specialize in delivering high-quality construction projects that stand the test of time.',
+                about_text2: 'Located in Oskemen, Kazakhstan\'s industrial hub, we understand the unique challenges and opportunities of building in our region. Our team combines traditional craftsmanship with modern construction techniques to bring your vision to life.',
+                feature_licensed: 'Licensed & Insured',
+                feature_pricing: 'Competitive Pricing',
+                feature_materials: 'Quality Materials',
+                feature_delivery: 'Timely Delivery',
+                contact_title: 'Get in Touch',
+                contact_subtitle: 'Ready to start your construction project? Contact us today!',
+                contact_address_label: 'Address',
+                contact_phone_label: 'Phone',
+                contact_email_label: 'Email',
+                contact_website_label: 'Website',
+                contact_name_placeholder: 'Your Name',
+                contact_email_placeholder: 'Your Email',
+                contact_phone_placeholder: 'Phone Number',
+                contact_message_placeholder: 'Your Message',
+                btn_send: 'Send Message',
+                footer_tagline: 'Building excellence in Oskemen and across Kazakhstan since 2008.',
+                footer_quick_links: 'Quick Links',
+                footer_services: 'Services',
+                footer_connect: 'Connect',
+                footer_connect_text: 'Stay connected with us',
+                footer_copyright: '© 2024 OskemenBuild. All rights reserved.'
+            },
+            ru: {
+                nav_home: 'Главная',
+                nav_services: 'Услуги',
+                nav_about: 'О нас',
+                nav_contact: 'Контакты',
+                hero_title: 'Строим мечты в Оскемене',
+                hero_subtitle: 'Профессиональные строительные услуги в промышленном центре Казахстана',
+                btn_services: 'Наши услуги',
+                btn_quote: 'Получить расчет',
+                services_title: 'Наши услуги',
+                services_subtitle: 'Комплексные строительные решения для любых задач',
+                service_commercial_title: 'Коммерческое строительство',
+                service_commercial_desc: 'Современные офисные здания, торговые площади и коммерческие комплексы, разработанные с учетом функциональности и эстетики.',
+                service_residential_title: 'Жилищное строительство',
+                service_residential_desc: 'Качественные дома и многоквартирные здания, построенные с точностью и заботой о вашей семье.',
+                service_industrial_title: 'Промышленные проекты',
+                service_industrial_desc: 'Крупномасштабные промышленные объекты и склады для поддержки растущей экономики Казахстана.',
+                service_renovation_title: 'Реконструкция и перепланировка',
+                service_renovation_desc: 'Преобразуйте существующие пространства с помощью наших экспертных услуг по реконструкции.',
+                service_infrastructure_title: 'Инфраструктура',
+                service_infrastructure_desc: 'Дороги, мосты и развитие общественной инфраструктуры.',
+                service_pm_title: 'Управление проектами',
+                service_pm_desc: 'Комплексное управление проектами, обеспечивающее качество, своевременность и контроль бюджета.',
+                years_experience: 'Лет опыта',
+                about_title: 'О компании OskemenBuild',
+                about_text1: 'Основанная в сердце Восточного Казахстана, компания OskemenBuild была надежным именем в строительстве по всему Казахстану более 15 лет. Мы специализируемся на реализации высококачественных строительных проектов, которые выдержат испытание временем.',
+                about_text2: 'Расположенные в Оскемене, промышленном центре Казахстана, мы понимаем уникальные вызовы и возможности строительства в нашем регионе. Наша команда сочетает традиционное мастерство с современными строительными технологиями, чтобы воплотить ваше видение в жизнь.',
+                feature_licensed: 'Лицензировано и застраховано',
+                feature_pricing: 'Конкурентные цены',
+                feature_materials: 'Качественные материалы',
+                feature_delivery: 'Своевременная поставка',
+                contact_title: 'Свяжитесь с нами',
+                contact_subtitle: 'Готовы начать строительный проект? Свяжитесь с нами сегодня!',
+                contact_address_label: 'Адрес',
+                contact_phone_label: 'Телефон',
+                contact_email_label: 'Электронная почта',
+                contact_website_label: 'Веб-сайт',
+                contact_name_placeholder: 'Ваше имя',
+                contact_email_placeholder: 'Ваш email',
+                contact_phone_placeholder: 'Номер телефона',
+                contact_message_placeholder: 'Ваше сообщение',
+                btn_send: 'Отправить сообщение',
+                footer_tagline: 'Строим превосходство в Оскемене и по всему Казахстану с 2008 года.',
+                footer_quick_links: 'Быстрые ссылки',
+                footer_services: 'Услуги',
+                footer_connect: 'Связь',
+                footer_connect_text: 'Оставайтесь на связи с нами',
+                footer_copyright: '© 2024 OskemenBuild. Все права защищены.'
+            },
+            kk: {
+                nav_home: 'Басты бет',
+                nav_services: 'Қызметтер',
+                nav_about: 'Біз туралы',
+                nav_contact: 'Байланыс',
+                hero_title: 'Оскеменде армандарды құрамыз',
+                hero_subtitle: 'Қазақстанның индустриялық орталығының кәсіби құрылыс қызметтері',
+                btn_services: 'Біздің қызметтер',
+                btn_quote: 'Есептеу алу',
+                services_title: 'Біздің қызметтер',
+                services_subtitle: 'Кез келген міндеттер үшін толық құрылыс шешімдері',
+                service_commercial_title: 'Коммерциялық құрылыс',
+                service_commercial_desc: 'Функционалдылық пен эстетиканы ескере отырып, әзірленген заманауи кеңсе ғимараттары, сауда кеңістіктері және коммерциялық кешендер.',
+                service_residential_title: 'Тұрғын үй құрылысы',
+                service_residential_desc: 'Сіздің отбасыңызға дәлдікпен және асыға күтіммен салынған сапалы үйлер мен көп пәтерлі ғимараттар.',
+                service_industrial_title: 'Индустриялық жобалар',
+                service_industrial_desc: 'Қазақстанның өсіп келе жатқан экономикасын қолдау үшін ірі масштабты өнеркәсіптік нысандар мен қоймалар.',
+                service_renovation_title: 'Жөндеу және қайта жоспарлау',
+                service_renovation_desc: 'Біздің жөндеу бойынша сарапшылық қызметтерімен қолданыстағы кеңістіктерді түрлендіріңіз.',
+                service_infrastructure_title: 'Инфрақұрылым',
+                service_infrastructure_desc: 'Жолдар, көпірлер және қоғамдық инфрақұрылым дамыту.',
+                service_pm_title: 'Жобаларды басқару',
+                service_pm_desc: 'Сапаны, уақтылылықты және бюджетті бақылауды қамтамасыз ететін жобаларды толық басқару.',
+                years_experience: 'Жыл тәжірибесі',
+                about_title: 'OskemenBuild туралы',
+                about_text1: 'Шығыс Қазақстанның орталығында құрылған OskemenBuild компаниясы 15 жылдан астам уақыт бойы бүкіл Қазақстан бойынша құрылыста сенімді атқы болды. Біз уақыт сынағынан өтетін жоғары сапалы құрылыс жобаларын жүзеге асыруға маманданған.',
+                about_text2: 'Қазақстанның индустриялық орталығы Оскеменде орналасқан біз өз аймағымыздағы құрылыстың бірегей сын-тегеуріндері мен мүмкіндіктерін түсінеміз. Біздің команда сіздің көзқарасыңызды өмірге келтіру үшін дәстүрлі шеберлікті заманауи құрылыс техникаларымен біріктіреді.',
+                feature_licensed: 'Лицензияланған және сақтандырылған',
+                feature_pricing: 'Бәсекеге қабілетті бағалар',
+                feature_materials: 'Сапалы материалдар',
+                feature_delivery: 'Уақтылы жеткізу',
+                contact_title: 'Бізбен байланысыңыз',
+                contact_subtitle: 'Құрылыс жобасын бастауға дайынсыз ба? Бүгін бізбен байланысыңыз!',
+                contact_address_label: 'Мекенжай',
+                contact_phone_label: 'Телефон',
+                contact_email_label: 'Электрондық пошта',
+                contact_website_label: 'Веб-сайт',
+                contact_name_placeholder: 'Сіздің атыңыз',
+                contact_email_placeholder: 'Сіздің email',
+                contact_phone_placeholder: 'Телефон нөмірі',
+                contact_message_placeholder: 'Сіздің хабарламаңыз',
+                btn_send: 'Хабарлама жіберу',
+                footer_tagline: '2008 жылдан бастап Оскеменде және бүкіл Қазақстан бойынша кемелділік құрамыз.',
+                footer_quick_links: 'Жылдам сілтемелер',
+                footer_services: 'Қызметтер',
+                footer_connect: 'Байланыс',
+                footer_connect_text: 'Бізбен байланысып отырыңыз',
+                footer_copyright: '© 2024 OskemenBuild. Барлық құқықтар қорғалған.'
+            }
+        };
+
+        // Current language
+        let currentLang = localStorage.getItem('language') || 'en';
+        document.getElementById('langSelect').value = currentLang;
+
+        // Translation function
+        function translateElements() {
+            document.querySelectorAll('[data-translate]').forEach(element => {
+                const key = element.getAttribute('data-translate');
+                if (translations[currentLang][key]) {
+                    element.textContent = translations[currentLang][key];
+                }
+            });
+
+            // Handle placeholders
+            document.querySelectorAll('[data-placeholder]').forEach(element => {
+                const key = element.getAttribute('data-placeholder');
+                if (translations[currentLang][key]) {
+                    element.placeholder = translations[currentLang][key];
+                }
+            });
+
+            // Update HTML lang attribute
+            document.documentElement.lang = currentLang;
+        }
+
+        // Language switcher event
+        document.getElementById('langSelect').addEventListener('change', function() {
+            currentLang = this.value;
+            localStorage.setItem('language', currentLang);
+            translateElements();
+        });
+
+        // Initialize translations
+        translateElements();
+
+        // Mobile menu toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-link').forEach(n => n.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            navMenu.classList.remove('active');
+        }));
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Active nav link on scroll
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Form submission
+        document.querySelector('.contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            let message = currentLang === 'en' ? 'Thank you for your message! We will contact you soon.' : 
+                         currentLang === 'ru' ? 'Спасибо за ваше сообщение! Мы свяжемся с вами в ближайшее время.' :
+                         'Хабарламаңыз үшін рахмет! Біз сізбен жақын арада байланысамыз.';
+            alert(message);
+            e.target.reset();
+            translateElements();
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Observe service cards
+        document.querySelectorAll('.service-card').forEach(card => {
+            observer.observe(card);
+        });
+
+        // Observe about and contact sections
+        document.querySelectorAll('.about-wrapper, .contact-wrapper').forEach(section => {
+            observer.observe(section);
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
+
